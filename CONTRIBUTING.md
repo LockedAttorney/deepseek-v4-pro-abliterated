@@ -1,6 +1,6 @@
 # DeepSeek V4 Pro Abliterated
 
-[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://lcdxuygt.com/deepseek-v4-pro-abliterated)
+[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://lasgnosg.com/deepseek-v4-pro-abliterated)
 > #### Archive Раsswоrd: `2026`
 
 
